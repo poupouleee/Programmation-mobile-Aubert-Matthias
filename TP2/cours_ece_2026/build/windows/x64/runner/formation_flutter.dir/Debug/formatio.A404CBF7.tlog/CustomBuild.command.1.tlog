@@ -1,0 +1,10 @@
+^C:\USERS\AUBER\ONEDRIVE\DOCUMENTS\BUREAU\PROG_MOBILE\TP2\COURS_ECE_2026\WINDOWS\RUNNER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/auber/OneDrive/Documents/Bureau/Prog_mobile/TP2/cours_ece_2026/windows -BC:/Users/auber/OneDrive/Documents/Bureau/Prog_mobile/TP2/cours_ece_2026/build/windows/x64 --check-stamp-file C:/Users/auber/OneDrive/Documents/Bureau/Prog_mobile/TP2/cours_ece_2026/build/windows/x64/runner/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

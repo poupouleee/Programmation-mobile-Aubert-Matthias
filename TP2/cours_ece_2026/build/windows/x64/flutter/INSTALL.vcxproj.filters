@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\auber\OneDrive\Documents\Bureau\Prog_mobile\TP2\cours_ece_2026\build\windows\x64\CMakeFiles\0f013eefbf3f6605a1f3a94275214469\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{49B3BFA0-9F0B-3940-959B-078EEE4CC85F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
