@@ -1,0 +1,28 @@
+^C:\USERS\AUBER\ONEDRIVE\DOCUMENTS\BUREAU\PROG_MOBILE\TP3\COURS_ECE_2026\BUILD\WINDOWS\X64\CMAKEFILES\73F14720858053635FE98696A6CE44AF\FLUTTER_WINDOWS.DLL.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E env FLUTTER_ROOT=C:\Users\auber\develop\flutter PROJECT_DIR=C:\Users\auber\OneDrive\Documents\Bureau\Prog_mobile\TP3\cours_ece_2026 FLUTTER_ROOT=C:\Users\auber\develop\flutter FLUTTER_EPHEMERAL_DIR=C:\Users\auber\OneDrive\Documents\Bureau\Prog_mobile\TP3\cours_ece_2026\windows\flutter\ephemeral PROJECT_DIR=C:\Users\auber\OneDrive\Documents\Bureau\Prog_mobile\TP3\cours_ece_2026 FLUTTER_TARGET=lib\main.dart DART_DEFINES=RkxVVFRFUl9WRVJTSU9OPTMuMzguNg==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049OGI4NzI4Njg0OQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049NzhmYzMwMTJlNA==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMC43 DART_OBFUSCATION=false TRACK_WIDGET_CREATION=true TREE_SHAKE_ICONS=true PACKAGE_CONFIG=C:\Users\auber\OneDrive\Documents\Bureau\Prog_mobile\TP3\cours_ece_2026\.dart_tool\package_config.json C:/Users/auber/develop/flutter/packages/flutter_tools/bin/tool_backend.bat windows-x64 Release
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AUBER\ONEDRIVE\DOCUMENTS\BUREAU\PROG_MOBILE\TP3\COURS_ECE_2026\BUILD\WINDOWS\X64\CMAKEFILES\CF2FF137A31619129A16C5E70E0B4152\FLUTTER_ASSEMBLE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AUBER\ONEDRIVE\DOCUMENTS\BUREAU\PROG_MOBILE\TP3\COURS_ECE_2026\WINDOWS\FLUTTER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/auber/OneDrive/Documents/Bureau/Prog_mobile/TP3/cours_ece_2026/windows -BC:/Users/auber/OneDrive/Documents/Bureau/Prog_mobile/TP3/cours_ece_2026/build/windows/x64 --check-stamp-file C:/Users/auber/OneDrive/Documents/Bureau/Prog_mobile/TP3/cours_ece_2026/build/windows/x64/flutter/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

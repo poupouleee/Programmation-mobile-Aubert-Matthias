@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\auber\OneDrive\Documents\Bureau\Prog_mobile\TP3\cours_ece_2026\build\windows\x64\CMakeFiles\73f14720858053635fe98696a6ce44af\flutter_windows.dll.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\auber\OneDrive\Documents\Bureau\Prog_mobile\TP3\cours_ece_2026\build\windows\x64\CMakeFiles\cf2ff137a31619129a16c5e70e0b4152\flutter_assemble.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\auber\OneDrive\Documents\Bureau\Prog_mobile\TP3\cours_ece_2026\windows\flutter\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\auber\OneDrive\Documents\Bureau\Prog_mobile\TP3\cours_ece_2026\build\windows\x64\flutter\CMakeFiles\flutter_assemble" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{5AD5B418-7143-3DFA-9372-F3151493A5C0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

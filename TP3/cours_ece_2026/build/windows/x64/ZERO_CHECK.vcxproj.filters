@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\auber\OneDrive\Documents\Bureau\Prog_mobile\TP3\cours_ece_2026\build\windows\x64\CMakeFiles\f8713d0278b7e7bb6c51dfbf53ec46bf\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{5AD5B418-7143-3DFA-9372-F3151493A5C0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

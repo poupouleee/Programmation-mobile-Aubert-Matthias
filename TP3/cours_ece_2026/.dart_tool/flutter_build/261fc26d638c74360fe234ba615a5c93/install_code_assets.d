@@ -1,0 +1,1 @@
+ C:\\Users\\auber\\OneDrive\\Documents\\Bureau\\Prog_mobile\\TP3\\cours_ece_2026\\.dart_tool\\flutter_build\\261fc26d638c74360fe234ba615a5c93\\native_assets.json: 
